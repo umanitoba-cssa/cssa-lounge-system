@@ -14,7 +14,6 @@ import Management from "./components/management";
  * navigate, and this plugin's scoped API client.
  */
 export default function register(plugin: FrontendPlugin) {
-    console.log("tab plugin register called");
     plugin.register("ui", {
         mount: PluginUIMountPoint.CART_SIDEBAR,
         component: Login,
