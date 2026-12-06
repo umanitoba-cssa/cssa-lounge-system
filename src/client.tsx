@@ -4,6 +4,7 @@ import {
 } from "@tessellatepos/plugin-sdk";
 import Login from "./components/login";
 import TabPage from "./components/tab-view";
+import Management from "./components/management";
 
 /**
  * Client entry. The frontend's PluginLoader import()s the built bundle
@@ -20,5 +21,9 @@ export default function register(plugin: FrontendPlugin) {
     plugin.register("ui", {
         mount: PluginUIMountPoint.PAGE,
         component: TabPage,
+    });
+    plugin.register("ui", {
+        mount: PluginUIMountPoint.SETTINGS_TAB,
+        component: Management,
     });
 }
