@@ -6,7 +6,7 @@ const mountAPI = (plugin: ServerPlugin) => {
 
     // Temporary endpoints to show that the tabs table works, to remove during proper API implementation
     plugin.register("api", {
-        route: "/tab",
+        route: "/api/tab",
         method: PluginApiMethod.GET,
         handler: async (_req, ctx) => {
             const rows = (await ctx.db.table("tabs").find()) as TabEntry[];
@@ -16,7 +16,7 @@ const mountAPI = (plugin: ServerPlugin) => {
     });
 
     plugin.register("api", {
-        route: "/tab",
+        route: "/api/tab",
         method: PluginApiMethod.POST,
         handler: async (_, ctx) => {
             const tab = ctx.db.table("tabs");
