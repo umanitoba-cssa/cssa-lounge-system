@@ -31,7 +31,7 @@ const mountDB = (plugin: ServerPlugin) => {
             name: "id",
             type: PluginColumnType.INTEGER,
             primaryKey: true,
-            auto_increment: true
+            autoIncrement: true
           },
           {
             name: "name",
