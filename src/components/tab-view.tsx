@@ -30,7 +30,7 @@ function TabPage({ context }: { context: PluginContext }) {
   const totalCents = SAMPLE_ITEMS.reduce((sum, row) => sum + Number(row.tab_amount), 0);
 
   // Temporarily showing a list of all tabs, instead of just this user's tab until we can do auth and accounts properly 
-  const tabs = usePluginApi<TabArrResponse>(context.api, "/tab");
+  const tabs = usePluginApi<TabArrResponse>(context.api, "/api/tab");
 
   return (
     <div style={{ maxWidth: "40rem", margin: "1.5rem auto", padding: "1rem" }}>

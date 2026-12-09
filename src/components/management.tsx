@@ -19,7 +19,7 @@ function Management({ context }: { context: PluginContext }) {
     setLoading(true);
     try {
       const tabs = await context.api.call<TabArrResponse>(
-        "/tab",
+        "/api/tab",
         PluginApiMethod.GET,
     );
       setRows(tabs.entries);
